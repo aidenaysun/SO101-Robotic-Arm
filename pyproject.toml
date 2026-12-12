@@ -1,0 +1,10 @@
+[project]
+name = "so101-robotic-arm"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "lerobot[core-scripts,feetech,kinematics,remote,smolvla,training]",
+]
+
+[tool.uv.sources]
+lerobot = { git = "https://github.com/huggingface/lerobot.git", rev = "5831498454e93c71d209ff2e5e823e434f1efd15" }

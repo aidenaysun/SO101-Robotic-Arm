@@ -1,1 +1,0 @@
-lerobot[core_scripts,feetech,kinematics,training,smolvla] @ git+https://github.com/huggingface/lerobot.git@5831498454e93c71d209ff2e5e823e434f1efd15
