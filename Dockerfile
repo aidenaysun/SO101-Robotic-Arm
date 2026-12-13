@@ -17,4 +17,6 @@ COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --no-dev --no-install-project --no-cache
 
 COPY . .
+COPY robot-calibration/ /opt/lerobot/calibration/
+ENV HF_LEROBOT_CALIBRATION=/opt/lerobot/calibration
 CMD ["bash"]

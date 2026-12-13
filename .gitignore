@@ -8,3 +8,4 @@ calibration/
 outputs/
 datasets/
 *.safetensors
+/robot-calibration
