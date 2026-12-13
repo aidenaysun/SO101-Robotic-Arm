@@ -19,6 +19,6 @@ lerobot-rollout \
   --rename_map='{"observation.images.world":"observation.images.camera1"}' \
   --task="Pick up the cube and place it in the cup" \
   --fps=30 \
-  --duration=20 \
+  --duration=60 \
   --interactive=true \
   --return_to_initial_position=false
