@@ -1,0 +1,9 @@
+services:
+  rollout:
+    image: ghcr.io/aidenaysun/so101-robotic-arm:latest
+    volumes:
+      - "./checkpoints:/app/checkpoints:ro"
+    devices:
+      - "/dev/ttyACM0:/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B14113226-if00"
+      - "/dev/video0:/dev/v4l/by-id/usb-Innomaker_Innomaker-U20CAM-1080p-S1_SN0001-video-index0"
+    command: ["bash", "/app/rollout.sh"]

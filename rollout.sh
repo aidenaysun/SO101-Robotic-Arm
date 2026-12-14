@@ -16,6 +16,6 @@ lerobot-rollout \
   --robot.cameras="{world: {type: opencv, index_or_path: \"$camera_path\", width: 640, height: 480, fps: 30, fourcc: MJPG, warmup_s: 3}}" \
   --rename_map='{"observation.images.world":"observation.images.camera1"}' \
   --task="Pick up the cube and place it in the cup" \
-  --duration=20 \
+  --duration=120 \
   --interactive=true \
   --return_to_initial_position=false
